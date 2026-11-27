@@ -1,4 +1,4 @@
-// Small Chrome DevTools Protocol helper (own code, from our popyca-games repo): starts headless Chrome with its own profile
+// Small Chrome DevTools Protocol helper (own code, from our games repo): starts headless Chrome with its own profile
 // (muted), and gives tab commands (evaluate, click, tap, screenshot, device emulation). Comments below are in Turkish.
 // Küçük CDP yardımcısı: başsız Chrome'u ayrı profille açar, sekme komutları (evaluate, tıklama, ekran görüntüsü, cihaz öykünmesi).
 import { spawn, execSync } from 'node:child_process';

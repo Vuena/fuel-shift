@@ -54,7 +54,7 @@ Any static file server works. The game needs to be served over http (ES modules 
 ### QA tools (`tools/`, headless Chrome over CDP)
 
 The tools expect the repo root served on port 8811 (`node tools/serve.mjs 8811 .`, game at `/public/`) or a `URL=` environment variable,
-and they use our headless-Chrome helper from a sibling repo (`popyca-games/scripts/lib/cdp.mjs`, not included here).
+and they use our headless-Chrome helper from a sibling repo (`scripts/lib/cdp.mjs`, not included here).
 
 - `play.mjs` runs a full day with the in-page autopilot (`?bot`, `public/js/qa.js`). The autopilot moves through the same
   stick input a player uses, buys pads and upgrades and picks perks. The script reports the economy per shift, FPS and every
